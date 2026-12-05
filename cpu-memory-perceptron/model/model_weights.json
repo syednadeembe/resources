@@ -1,0 +1,19 @@
+{
+  "model": "cpu-memory-perceptron-v1",
+  "features": [
+    "cpu_fraction",
+    "memory_fraction"
+  ],
+  "weights": [
+    0.05,
+    -0.059999999999999984
+  ],
+  "bias": 0.0,
+  "learning_rate": 0.1,
+  "epochs": 3,
+  "threshold": 0.0,
+  "labels": {
+    "0": "Hold steady",
+    "1": "Scale up"
+  }
+}
